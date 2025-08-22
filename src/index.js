@@ -1,0 +1,14 @@
+var tsString = 'string test';
+console.log(tsString, typeof tsString);
+var tsNumber = 150;
+console.log(tsNumber, typeof tsNumber);
+var tsBoolean = true;
+console.log(tsBoolean, typeof tsBoolean);
+var tsNull = null;
+console.log(tsNull, typeof tsNull);
+var tsAny = { key: 'hello' };
+console.log(tsAny, typeof tsAny);
+tsAny = 32;
+console.log(tsAny, typeof tsNull, "change to number");
+tsAny = 'hello';
+console.log(tsAny, typeof tsNull, "change to string");
